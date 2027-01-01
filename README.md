@@ -1,6 +1,9 @@
 # Desktop Migu FPS Unlocker & Limiter
+
 Overrides Desktop Migu's rendering and window-tracking frame rate to any
 desired target FPS (higher or lower than default).
+
+https://github.com/user-attachments/assets/27121003-5cee-4a05-8378-7468c0e78e90
 
 > This mod is made by Gemini 4 Neon.
 
@@ -25,7 +28,7 @@ desired target FPS (higher or lower than default).
 1. Open Windhawk
 2. Go to Settings, enable Developer mode
 3. Back to the mod list, scroll way down and press Create new mod
-4. On the code editor, copy the content of [desktop-migu-fps-unlocker.wh.cpp](https://github.com/github-harunadev/desktop-migu-fps-unlocker/main/desktop-migu-fps-unlocker.wh.cpp) to the code editor
+4. On the code editor, copy the content of [desktop-migu-fps-unlocker.wh.cpp](https://github.com/github-harunadev/desktop-migu-fps-unlocker/blob/main/desktop-migu-fps-unlocker.wh.cpp) to the code editor
 5. Compile and enjoy!
 
 ## What this mod does
