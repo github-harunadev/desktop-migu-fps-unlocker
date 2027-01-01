@@ -9,6 +9,11 @@ https://github.com/user-attachments/assets/27121003-5cee-4a05-8378-7468c0e78e90
 
 > This mod is made by Gemini 4 Neon.
 
+## Why Windhawk mod, instead of contributing to Desktop Migu directly?
+> In this section 'I' mean harunadev, not Gemini. I specifically asked Gemini to make a windhawk mod for it.
+- Desktop Migu is a separate program with frequent updates. I acknowledge that building Desktop Migu by myself would always be a ton of times better than hot-wiring, but I suspected that each Migu's update would undo the patch I've done, and I have no intent to frequently update, since this is super-duper-not-required-side-project for me.
+- About contributing to Desktop Migu, similar to the reason above, I recognize that the original developer of Desktop Migu would already be capable of making this feature, and everyone would still be perfectly fine with 20 FPS.
+
 ## Disclaimer
 
 - **Power & Resource Consumption:** Enabling a custom FPS higher than Desktop
