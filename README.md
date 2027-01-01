@@ -1,6 +1,6 @@
 # Desktop Migu FPS Unlocker & Limiter
 
-Overrides Desktop Migu's rendering and window-tracking frame rate to any
+Overrides [Desktop Migu](https://github.com/mercen-lee/desktop-migu)'s rendering and window-tracking frame rate to any
 desired target FPS (higher or lower than default).
 
 https://github.com/user-attachments/assets/27121003-5cee-4a05-8378-7468c0e78e90
