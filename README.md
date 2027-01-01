@@ -1,5 +1,7 @@
 # Desktop Migu FPS Unlocker & Limiter
 
+[![works on my machine badge](https://cdn.jsdelivr.net/gh/nikku/works-on-my-machine@v0.4.0/badge.svg)](https://github.com/nikku/works-on-my-machine)
+
 Overrides [Desktop Migu](https://github.com/mercen-lee/desktop-migu)'s rendering and window-tracking frame rate to any
 desired target FPS (higher or lower than default).
 
